@@ -1,0 +1,247 @@
+WEBVTT
+
+00:00:00.385 --> 00:00:02.030
+This is the schedule in Moonlight,
+
+00:00:02.030 --> 00:00:04.402
+from an empty shift to a sent week.
+
+00:00:05.287 --> 00:00:08.583
+This is the tech timeline. Time runs down the page,
+
+00:00:08.583 --> 00:00:12.119
+and each column is a shift. At the top of a shift is a title,
+
+00:00:12.119 --> 00:00:16.154
+then the crew, then the hours. The title is optional.
+
+00:00:16.889 --> 00:00:19.371
+On the left are the jobs nobody has yet.
+
+00:00:19.371 --> 00:00:21.898
+Blue is an event, green is holiday lighting,
+
+00:00:21.898 --> 00:00:23.881
+purple is permanent lighting.
+
+00:00:24.622 --> 00:00:27.179
+Scroll,  and the days follow each other.
+
+00:00:27.179 --> 00:00:29.291
+Columns come and go with the work.
+
+00:00:29.291 --> 00:00:31.221
+At night there is one for the night crew,
+
+00:00:31.221 --> 00:00:33.473
+and Saturday morning needs four.
+
+00:00:35.764 --> 00:00:39.312
+Back to Friday. Plus Column adds an empty column.
+
+00:00:39.312 --> 00:00:42.013
+If you don't need it, the X takes it away.
+
+00:00:42.013 --> 00:00:44.208
+A column is never there for good.
+
+00:00:44.946 --> 00:00:47.338
+To make a shift, drag Shift onto the day,
+
+00:00:47.338 --> 00:00:49.215
+at the time it starts.
+
+00:00:49.949 --> 00:00:53.896
+It opens with two empty slots. The first one is the lead.
+
+00:00:53.896 --> 00:00:56.022
+Give it a title if you want one.
+
+00:00:56.758 --> 00:00:59.627
+Now give it work, even before it has people.
+
+00:00:59.627 --> 00:01:01.878
+Drag Maple Row onto the shift.
+
+00:01:02.612 --> 00:01:05.909
+Maple Row is six man-hours. With two slots,
+
+00:01:05.909 --> 00:01:07.667
+that is three hours.
+
+00:01:08.406 --> 00:01:10.198
+Open the shift and add a third slot,
+
+00:01:10.198 --> 00:01:12.631
+and the same job takes two hours.
+
+00:01:13.369 --> 00:01:16.525
+Take the slot away,  and it is three hours again.
+
+00:01:17.263 --> 00:01:21.325
+To fill the slots, open On call. Each name has two numbers:
+
+00:01:21.325 --> 00:01:25.008
+the hours for this week, and the hours for this pay period.
+
+00:01:25.745 --> 00:01:30.171
+Drag Hayden onto the shift. The first person in takes the lead slot.
+
+00:01:30.907 --> 00:01:33.224
+Or click a slot to pick from a list.
+
+00:01:33.224 --> 00:01:36.420
+It shows what the shift does to each person's week and pay period,
+
+00:01:36.420 --> 00:01:38.244
+and who is already busy.
+
+00:01:38.982 --> 00:01:42.471
+Arden has the fewest hours, so Arden is the second.
+
+00:01:43.208 --> 00:01:47.028
+On Saturday, Finley takes over from Sam part way through the day.
+
+00:01:47.028 --> 00:01:50.848
+That is a crew change, and it drags on like everything else.
+
+00:01:51.584 --> 00:01:54.046
+Now a job that needs more than one window.
+
+00:01:54.046 --> 00:01:57.466
+Open the Finchley anniversary, still on Saturday.
+
+00:01:58.201 --> 00:02:00.755
+There is a lunch in the room from 11 to 1.
+
+00:02:00.755 --> 00:02:03.602
+So setup can be 9 to 11 in the morning,
+
+00:02:04.343 --> 00:02:07.921
+or, with Plus Window, 1 to 5 in the afternoon.
+
+00:02:07.921 --> 00:02:10.094
+Two windows, one day.
+
+00:02:10.832 --> 00:02:13.735
+Can they start on Friday too? Tap Friday,
+
+00:02:13.735 --> 00:02:15.851
+and it gets the same two windows.
+
+00:02:15.851 --> 00:02:18.891
+Turn off Same times to give a day its own hours.
+
+00:02:19.629 --> 00:02:23.361
+Takedown works the same way. This brunch is on Sunday.
+
+00:02:23.361 --> 00:02:25.534
+Takedown can be 1 to 3,
+
+00:02:26.270 --> 00:02:28.604
+or a second window later that day.
+
+00:02:29.338 --> 00:02:32.089
+Back to the Friday crew, to fill in the day.
+
+00:02:32.089 --> 00:02:35.376
+Drag a Block to seven o'clock,  and call it Load.
+
+00:02:37.413 --> 00:02:41.456
+Then Travel. It takes the name of the city from the next job.
+
+00:02:42.192 --> 00:02:44.637
+Finchley now has a Friday afternoon window,
+
+00:02:44.637 --> 00:02:46.969
+so it can go on this shift at one.
+
+00:02:47.707 --> 00:02:51.027
+Travel there, and travel back to the warehouse after.
+
+00:02:53.085 --> 00:02:55.809
+Then one more Block. Choose Warehouse,
+
+00:02:55.809 --> 00:02:58.048
+and it runs to the end of the shift.
+
+00:02:58.786 --> 00:03:01.713
+To fix is the list of everything that still needs you.
+
+00:03:01.713 --> 00:03:04.875
+Events with no times, jobs whose lead is missing a level,
+
+00:03:04.875 --> 00:03:07.803
+open slots, and people over their hours.
+
+00:03:08.541 --> 00:03:12.285
+Click one and it takes you there. This wedding needs a Tech lead 2,
+
+00:03:12.285 --> 00:03:14.841
+and the lead on that shift is not one yet.
+
+00:03:15.579 --> 00:03:18.410
+Click Move, and pick a shift with the right lead.
+
+00:03:18.410 --> 00:03:20.528
+The number goes down by one.
+
+00:03:21.263 --> 00:03:23.489
+The warehouse has its own timeline.
+
+00:03:23.489 --> 00:03:27.479
+Here every column is a person, with the hours for the day at the top.
+
+00:03:28.214 --> 00:03:30.809
+Plus Person brings in a tech for the day.
+
+00:03:31.849 --> 00:03:35.580
+Staging, put aways and runout drag on the same way.
+
+00:03:36.610 --> 00:03:39.553
+Sales is the same idea, with meetings.
+
+00:03:40.425 --> 00:03:43.684
+People is the same schedule, one row for each person.
+
+00:03:43.684 --> 00:03:46.215
+On the right are the hours for the week and the pay period,
+
+00:03:46.215 --> 00:03:48.197
+and red means over forty.
+
+00:03:48.932 --> 00:03:52.672
+The techs are in two halves. Rotation A is six days on,
+
+00:03:52.672 --> 00:03:55.835
+Thursday through Wednesday. Then it is a week on call,
+
+00:03:55.835 --> 00:03:58.016
+while Rotation B works.
+
+00:03:58.753 --> 00:04:02.244
+Go to next week. The rotation is already there.
+
+00:04:02.244 --> 00:04:05.830
+A plus sign is a day on, and after that it says On call.
+
+00:04:06.566 --> 00:04:09.781
+Fill usual shifts gives everyone who is on their usual shift,
+
+00:04:09.781 --> 00:04:12.978
+all at once. Then they only need a crew.
+
+00:04:13.713 --> 00:04:17.619
+For one person, click the day. Join a crew that is already out,
+
+00:04:17.619 --> 00:04:19.437
+or start a new shift.
+
+00:04:20.173 --> 00:04:22.579
+Nobody sees a change until you send it.
+
+00:04:22.579 --> 00:04:25.655
+Send, and it goes to the people it affects.
+
+00:04:26.390 --> 00:04:28.012
+That is the schedule.
