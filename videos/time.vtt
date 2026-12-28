@@ -60,101 +60,104 @@ The schedule knows Sam is off that day.
 00:00:55.415 --> 00:00:57.561
 This one asks for more hours than there are,
 
-00:00:57.561 --> 00:00:59.278
-so it is a decline.
+00:00:57.561 --> 00:01:00.338
+so it is a decline. It asks once more,
 
-00:01:00.015 --> 00:01:02.825
+00:01:00.338 --> 00:01:01.698
+to be sure.
+
+00:01:02.435 --> 00:01:05.246
 Balances shows what everybody has left.
 
-00:01:03.560 --> 00:01:05.443
+00:01:05.981 --> 00:01:07.863
 And Sam sees the answer.
 
-00:01:06.179 --> 00:01:08.700
+00:01:08.599 --> 00:01:11.120
 Now the clock. When the day starts,
 
-00:01:08.700 --> 00:01:10.263
+00:01:11.120 --> 00:01:12.683
 tap Clock in.
 
-00:01:11.001 --> 00:01:16.351
+00:01:13.421 --> 00:01:18.771
 Two hours on, a break. The timer shows how much of the fifteen minutes is gone.
 
-00:01:17.085 --> 00:01:20.083
+00:01:19.505 --> 00:01:22.503
 End the break, and work goes on. At noon,
 
-00:01:20.083 --> 00:01:22.005
+00:01:22.503 --> 00:01:24.425
 lunch works the same way.
 
-00:01:22.744 --> 00:01:25.569
+00:01:25.164 --> 00:01:27.989
 Then, at the end of the day, clock out.
 
-00:01:25.569 --> 00:01:27.562
+00:01:27.989 --> 00:01:29.982
 The hours are there right away.
 
-00:01:28.298 --> 00:01:31.775
+00:01:30.718 --> 00:01:34.195
 Forgot to clock out? The app says which day.
 
-00:01:32.513 --> 00:01:35.666
+00:01:34.933 --> 00:01:38.086
 Tap Fix, put in the right time, say what happened,
 
-00:01:35.666 --> 00:01:36.961
+00:01:38.086 --> 00:01:39.381
 and send.
 
-00:01:37.932 --> 00:01:40.725
+00:01:40.353 --> 00:01:43.146
 On the admin side, Time clock shows who is in,
 
-00:01:40.725 --> 00:01:43.334
+00:01:43.146 --> 00:01:45.754
 who is late, and who is not in yet.
 
-00:01:44.069 --> 00:01:49.012
+00:01:46.489 --> 00:01:51.433
 The requests are under To fix. Approve takes the times as they were asked for.
 
-00:01:49.748 --> 00:01:52.015
+00:01:52.169 --> 00:01:54.435
 Edit changes the times first.
 
-00:01:52.751 --> 00:01:56.003
+00:01:55.171 --> 00:01:58.423
 Every change is kept. Open a day on a time card,
 
-00:01:56.003 --> 00:01:58.196
+00:01:58.423 --> 00:02:00.616
 and it has what it was, what it is now,
 
-00:01:58.196 --> 00:01:59.689
+00:02:00.616 --> 00:02:02.109
 and who changed it.
 
-00:02:00.427 --> 00:02:02.865
-Pay periods are set once, under Team:
+00:02:02.847 --> 00:02:05.393
+Pay periods are set once, in Settings:
 
-00:02:02.865 --> 00:02:05.502
+00:02:05.393 --> 00:02:08.033
 how often, and the day the week starts.
 
-00:02:05.502 --> 00:02:07.728
+00:02:08.033 --> 00:02:10.260
 Overtime uses the same week.
 
-00:02:08.464 --> 00:02:10.309
+00:02:10.996 --> 00:02:12.841
 When the pay period's work is done,
 
-00:02:10.309 --> 00:02:15.999
+00:02:12.841 --> 00:02:18.530
 the employee submits the time. Missed clock-outs and open fixes have to be sorted out first.
 
-00:02:16.734 --> 00:02:18.857
+00:02:19.265 --> 00:02:21.388
 The office sees who has submitted.
 
-00:02:18.857 --> 00:02:21.263
+00:02:21.388 --> 00:02:23.794
 Not submitted is the list to chase.
 
-00:02:22.002 --> 00:02:24.955
+00:02:24.533 --> 00:02:27.486
 Here is the pay period before. Everyone is in,
 
-00:02:24.955 --> 00:02:28.131
+00:02:27.486 --> 00:02:30.663
 so it is green, and the payroll report is ready.
 
-00:02:28.865 --> 00:02:32.455
+00:02:31.397 --> 00:02:34.987
 Regular, overtime and time off, for everyone.
 
-00:02:32.455 --> 00:02:35.153
+00:02:34.987 --> 00:02:37.685
 Overtime is what goes over forty in a week.
 
-00:02:35.153 --> 00:02:37.700
+00:02:37.685 --> 00:02:40.231
 Export CSV gives you the file.
 
-00:02:38.435 --> 00:02:40.847
+00:02:40.966 --> 00:02:43.378
 That is time off and the time clock.
