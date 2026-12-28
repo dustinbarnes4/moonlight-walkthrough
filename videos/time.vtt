@@ -120,38 +120,41 @@ and it has what it was, what it is now,
 00:01:58.196 --> 00:01:59.689
 and who changed it.
 
-00:02:00.427 --> 00:02:02.869
+00:02:00.427 --> 00:02:02.865
 Pay periods are set once, under Team:
 
-00:02:02.869 --> 00:02:07.221
-how often, the day one starts, and the day the work week starts.
+00:02:02.865 --> 00:02:05.502
+how often, and the day the week starts.
 
-00:02:07.957 --> 00:02:09.802
+00:02:05.502 --> 00:02:07.728
+Overtime uses the same week.
+
+00:02:08.464 --> 00:02:10.309
 When the pay period's work is done,
 
-00:02:09.802 --> 00:02:15.492
+00:02:10.309 --> 00:02:15.999
 the employee submits the time. Missed clock-outs and open fixes have to be sorted out first.
 
-00:02:16.227 --> 00:02:18.350
+00:02:16.734 --> 00:02:18.857
 The office sees who has submitted.
 
-00:02:18.350 --> 00:02:20.756
+00:02:18.857 --> 00:02:21.263
 Not submitted is the list to chase.
 
-00:02:21.495 --> 00:02:24.448
+00:02:22.002 --> 00:02:24.955
 Here is the pay period before. Everyone is in,
 
-00:02:24.448 --> 00:02:27.624
+00:02:24.955 --> 00:02:28.131
 so it is green, and the payroll report is ready.
 
-00:02:28.358 --> 00:02:31.948
+00:02:28.865 --> 00:02:32.455
 Regular, overtime and time off, for everyone.
 
-00:02:31.948 --> 00:02:35.278
-Overtime counts by the week, not by the pay period.
+00:02:32.455 --> 00:02:35.153
+Overtime is what goes over forty in a week.
 
-00:02:35.278 --> 00:02:37.824
+00:02:35.153 --> 00:02:37.700
 Export CSV gives you the file.
 
-00:02:38.559 --> 00:02:40.971
+00:02:38.435 --> 00:02:40.847
 That is time off and the time clock.
