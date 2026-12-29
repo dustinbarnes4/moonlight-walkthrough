@@ -15,251 +15,254 @@ and each column is a shift. At the top of a shift is a title,
 00:00:12.119 --> 00:00:16.154
 then the crew, then the hours. The title is optional.
 
-00:00:16.889 --> 00:00:19.374
-On the left are the jobs nobody has yet.
+00:00:16.889 --> 00:00:19.027
+On the left are the jobs nobody has yet,
 
-00:00:19.374 --> 00:00:22.676
-C is a custom event, and P is a package.
+00:00:19.027 --> 00:00:22.049
+the biggest first. C is a custom event,
 
-00:00:23.411 --> 00:00:27.281
+00:00:22.049 --> 00:00:25.394
+P is a package, and the number is the man-hours.
+
+00:00:26.129 --> 00:00:29.999
 The bar on top is the pay period. The next one is a shade darker,
 
-00:00:27.281 --> 00:00:29.409
+00:00:29.999 --> 00:00:32.127
 here and on the week and the month.
 
-00:00:30.143 --> 00:00:32.640
+00:00:32.861 --> 00:00:35.358
 Blue is an event, green is Christmas lighting,
 
-00:00:32.640 --> 00:00:35.956
+00:00:35.358 --> 00:00:38.674
 purple is permanent lighting. And they are buttons.
 
-00:00:35.956 --> 00:00:39.187
+00:00:38.674 --> 00:00:41.905
 Click Christmas lighting, and only that kind is left.
 
-00:00:39.187 --> 00:00:42.531
+00:00:41.905 --> 00:00:45.249
 The rest fades, so a busy hour still looks busy.
 
-00:00:42.531 --> 00:00:45.254
+00:00:45.249 --> 00:00:47.972
 Click it again, and everything is back.
 
-00:00:45.995 --> 00:00:48.548
+00:00:48.713 --> 00:00:51.266
 Scroll, and the days follow each other.
 
-00:00:48.548 --> 00:00:52.149
+00:00:51.266 --> 00:00:54.867
 The columns stay put all week, and a quiet week has fewer.
 
-00:00:52.149 --> 00:00:54.713
+00:00:54.867 --> 00:00:57.431
 The night crew runs past midnight in one piece,
 
-00:00:54.713 --> 00:00:56.369
+00:00:57.431 --> 00:00:59.087
 right into Saturday.
 
-00:00:57.247 --> 00:01:00.795
+00:00:59.965 --> 00:01:03.513
 Back to Friday. Plus Column adds an empty column.
 
-00:01:00.795 --> 00:01:03.652
+00:01:03.513 --> 00:01:06.370
 If you don't need it, the X takes it away.
 
-00:01:04.390 --> 00:01:06.782
+00:01:07.108 --> 00:01:09.500
 To make a shift, drag Shift onto the day,
 
-00:01:06.782 --> 00:01:08.659
+00:01:09.500 --> 00:01:11.377
 at the time it starts.
 
-00:01:09.393 --> 00:01:13.340
+00:01:12.111 --> 00:01:16.058
 It opens with two empty slots. The first one is the lead.
 
-00:01:13.340 --> 00:01:15.466
+00:01:16.058 --> 00:01:18.183
 Give it a title if you want one.
 
-00:01:16.201 --> 00:01:19.070
+00:01:18.919 --> 00:01:21.788
 Now give it work, even before it has people.
 
-00:01:19.070 --> 00:01:21.322
+00:01:21.788 --> 00:01:24.040
 Drag Maple Row onto the shift.
 
-00:01:22.056 --> 00:01:25.353
-Maple Row is six man-hours. With two slots,
+00:01:24.774 --> 00:01:28.727
+Maple Row is six man-hours. The first person counts as one,
 
-00:01:25.353 --> 00:01:27.111
-that is three hours.
+00:01:28.727 --> 00:01:30.839
+and the second as three quarters.
 
-00:01:27.850 --> 00:01:29.642
+00:01:30.839 --> 00:01:33.911
+So with two slots, that is four hours.
+
+00:01:34.650 --> 00:01:36.442
 Open the shift and add a third slot,
 
-00:01:29.642 --> 00:01:32.075
-and the same job takes two hours.
+00:01:36.442 --> 00:01:38.899
+and the same job takes three hours.
 
-00:01:32.813 --> 00:01:35.969
-Take the slot away, and it is three hours again.
+00:01:39.637 --> 00:01:42.813
+Take the slot away, and it is four hours again.
 
-00:01:36.707 --> 00:01:41.773
+00:01:43.551 --> 00:01:48.617
 To fill the slots, open On call. Each name has the hours already planned for the week,
 
-00:01:41.773 --> 00:01:43.132
+00:01:48.617 --> 00:01:49.975
 out of forty.
 
-00:01:43.868 --> 00:01:48.294
+00:01:50.712 --> 00:01:55.138
 Drag Hayden onto the shift. The first person in takes the lead slot.
 
-00:01:49.030 --> 00:01:51.347
+00:01:55.874 --> 00:01:58.191
 Or click a slot to pick from a list.
 
-00:01:51.347 --> 00:01:54.674
+00:01:58.191 --> 00:02:01.518
 It shows each person's levels, what the shift does to their week,
 
-00:01:54.674 --> 00:01:56.502
+00:02:01.518 --> 00:02:03.346
 and who is already busy.
 
-00:01:57.240 --> 00:02:00.729
+00:02:04.084 --> 00:02:07.573
 Arden has the fewest hours, so Arden is the second.
 
-00:02:01.466 --> 00:02:05.286
+00:02:08.310 --> 00:02:12.130
 On Saturday, Finley takes over from Sam part way through the day.
 
-00:02:05.286 --> 00:02:09.106
+00:02:12.130 --> 00:02:15.950
 That is a crew change, and it drags on like everything else.
 
-00:02:09.842 --> 00:02:12.304
+00:02:16.686 --> 00:02:19.148
 Now a job that needs more than one window.
 
-00:02:12.304 --> 00:02:15.724
+00:02:19.148 --> 00:02:22.568
 Open the Finchley anniversary, still on Saturday.
 
-00:02:16.459 --> 00:02:19.013
+00:02:23.303 --> 00:02:25.857
 There is a lunch in the room from 11 to 1.
 
-00:02:19.013 --> 00:02:22.568
+00:02:25.857 --> 00:02:29.412
 Open Window, and make setup 9 to 11 in the morning,
 
-00:02:23.309 --> 00:02:26.887
+00:02:30.153 --> 00:02:33.731
 or, with Plus Window, 1 to 5 in the afternoon.
 
-00:02:26.887 --> 00:02:29.061
+00:02:33.731 --> 00:02:35.905
 Two windows, one day.
 
-00:02:29.799 --> 00:02:32.702
+00:02:36.643 --> 00:02:39.546
 Can they start on Friday too? Tap Friday,
 
-00:02:32.702 --> 00:02:34.818
+00:02:39.546 --> 00:02:41.662
 and it gets the same two windows.
 
-00:02:34.818 --> 00:02:37.858
+00:02:41.662 --> 00:02:44.702
 Turn off Same times to give a day its own hours.
 
-00:02:38.596 --> 00:02:42.328
+00:02:45.440 --> 00:02:49.172
 Takedown works the same way. This brunch is on Sunday.
 
-00:02:42.328 --> 00:02:44.500
+00:02:49.172 --> 00:02:51.344
 Takedown can be 1 to 3,
 
-00:02:45.236 --> 00:02:47.570
+00:02:52.080 --> 00:02:54.414
 or a second window later that day.
 
-00:02:48.304 --> 00:02:51.055
+00:02:55.148 --> 00:02:57.899
 Back to the Friday crew, to fill in the day.
 
-00:02:51.055 --> 00:02:54.342
+00:02:57.899 --> 00:03:01.186
 Drag a Block to seven o'clock, and call it Load.
 
-00:02:56.379 --> 00:03:00.422
+00:03:03.223 --> 00:03:07.266
 Then Travel. It takes the name of the city from the next job.
 
-00:03:01.158 --> 00:03:03.603
+00:03:08.002 --> 00:03:10.447
 Finchley now has a Friday afternoon window,
 
-00:03:03.603 --> 00:03:05.936
+00:03:10.447 --> 00:03:12.780
 so it can go on this shift at one.
 
-00:03:06.674 --> 00:03:09.994
+00:03:13.518 --> 00:03:16.838
 Travel there, and travel back to the warehouse after.
 
-00:03:12.086 --> 00:03:14.810
+00:03:18.930 --> 00:03:21.654
 Then one more Block. Choose Warehouse,
 
-00:03:14.810 --> 00:03:17.049
+00:03:21.654 --> 00:03:23.893
 and it runs to the end of the shift.
 
-00:03:17.787 --> 00:03:20.714
+00:03:24.631 --> 00:03:27.558
 To fix is the list of everything that still needs you.
 
-00:03:20.714 --> 00:03:23.941
-Events with no times, jobs whose lead is missing a level,
+00:03:27.558 --> 00:03:30.965
+Events with no times, leads who are missing a level or a training,
 
-00:03:23.941 --> 00:03:26.017
-crews that are missing some experience,
+00:03:30.965 --> 00:03:34.438
+jobs nobody has yet, and people over their hours.
 
-00:03:26.017 --> 00:03:28.043
-and people over their hours.
-
-00:03:28.781 --> 00:03:32.295
+00:03:35.176 --> 00:03:38.690
 Click one and it takes you there. This wedding needs a lead two,
 
-00:03:32.295 --> 00:03:34.849
+00:03:38.690 --> 00:03:41.244
 and the lead on that shift is not one yet.
 
-00:03:35.587 --> 00:03:38.418
+00:03:41.982 --> 00:03:44.813
 Click Move, and pick a shift with the right lead.
 
-00:03:38.418 --> 00:03:40.536
+00:03:44.813 --> 00:03:46.932
 The number goes down by one.
 
-00:03:41.271 --> 00:03:43.497
+00:03:47.667 --> 00:03:49.893
 The warehouse has its own timeline.
 
-00:03:43.497 --> 00:03:47.487
+00:03:49.893 --> 00:03:53.882
 Here every column is a person, with the hours for the day at the top.
 
-00:03:48.222 --> 00:03:50.817
+00:03:54.617 --> 00:03:57.213
 Plus Person brings in a tech for the day.
 
-00:03:51.857 --> 00:03:55.588
+00:03:58.253 --> 00:04:01.984
 Staging, put aways and runout drag on the same way.
 
-00:03:56.638 --> 00:03:59.581
+00:04:03.033 --> 00:04:05.977
 Sales is the same idea, with meetings.
 
-00:04:00.436 --> 00:04:03.695
+00:04:06.832 --> 00:04:10.091
 People is the same schedule, one row for each person.
 
-00:04:03.695 --> 00:04:05.502
+00:04:10.091 --> 00:04:11.898
 On the right are the hours for the week,
 
-00:04:05.502 --> 00:04:07.486
+00:04:11.898 --> 00:04:13.882
 and red means over forty.
 
-00:04:08.221 --> 00:04:11.961
+00:04:14.617 --> 00:04:18.357
 The techs are in two halves. Rotation A is six days on,
 
-00:04:11.961 --> 00:04:15.124
+00:04:18.357 --> 00:04:21.520
 Thursday through Wednesday. Then it is a week on call,
 
-00:04:15.124 --> 00:04:17.305
+00:04:21.520 --> 00:04:23.701
 while Rotation B works.
 
-00:04:18.042 --> 00:04:21.533
+00:04:24.438 --> 00:04:27.929
 Go to next week. The rotation is already there.
 
-00:04:21.533 --> 00:04:25.119
+00:04:27.929 --> 00:04:31.515
 A plus sign is a day on, and after that it says On call.
 
-00:04:25.855 --> 00:04:29.070
+00:04:32.251 --> 00:04:35.466
 Fill usual shifts gives everyone who is on their usual shift,
 
-00:04:29.070 --> 00:04:32.267
+00:04:35.466 --> 00:04:38.663
 all at once. Then they only need a crew.
 
-00:04:33.002 --> 00:04:36.908
+00:04:39.398 --> 00:04:43.304
 For one person, click the day. Join a crew that is already out,
 
-00:04:36.908 --> 00:04:38.726
+00:04:43.304 --> 00:04:45.122
 or start a new shift.
 
-00:04:39.462 --> 00:04:41.868
+00:04:45.858 --> 00:04:48.264
 Nobody sees a change until you send it.
 
-00:04:41.868 --> 00:04:44.944
+00:04:48.264 --> 00:04:51.340
 Send, and it goes to the people it affects.
 
-00:04:45.679 --> 00:04:47.301
+00:04:52.075 --> 00:04:53.697
 That is the schedule.
